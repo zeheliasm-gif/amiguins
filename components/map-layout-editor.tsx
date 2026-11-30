@@ -43,7 +43,7 @@ function MovableInstance({id,children,duplicate=false,locked=false,selectionBoun
   function point(e:PointerEvent<SVGGElement>){const parent=e.currentTarget.parentElement?.parentElement as SVGGraphicsElement|null,m=parent?.getScreenCTM();return m?new DOMPoint(e.clientX,e.clientY).matrixTransform(m.inverse()):null;}
   const cx=bounds.x+bounds.width/2,cy=bounds.y+bounds.height/2;
   const content=offset.hidden?null:<g transform={`translate(${offset.x} ${offset.y}) translate(${cx} ${cy}) rotate(${offset.rotation??0}) scale(${offset.scale??1}) translate(${-cx} ${-cy})`} onClickCapture={duplicate&&!editor.enabled?e=>e.stopPropagation():undefined} onKeyDownCapture={duplicate&&!editor.enabled?e=>e.stopPropagation():undefined}>
-    {editor.enabled&&!locked&&!hasElements&&bounds.width>0&&<g className={`map-edit-handle ${editor.selected===id?'selected':''}`} role="button" tabIndex={0} aria-label={`Mover ${id}`} style={{touchAction:'none'}}
+    {editor.enabled&&!locked&&(!hasElements||selectionBounds)&&bounds.width>0&&<g className={`map-edit-handle ${editor.selected===id?'selected':''}`} role="button" tabIndex={0} aria-label={`Mover ${id}`} style={{touchAction:'none'}}
       onTouchStart={e=>e.stopPropagation()} onTouchMove={e=>e.stopPropagation()} onTouchEnd={e=>e.stopPropagation()}
       onClick={e=>{e.stopPropagation();editor.select(id);}}
       onPointerDown={e=>{if(e.button!==0)return;e.stopPropagation();e.preventDefault();const p=point(e);if(!p)return;editor.select(id);editor.move(id,offset.x,offset.y,true);drag.current={x:p.x,y:p.y,dx:offset.x,dy:offset.y};e.currentTarget.setPointerCapture(e.pointerId);}}
