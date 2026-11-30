@@ -152,6 +152,7 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
     <MovableMapElement id="cottage-stone-path"><image href={assetUrl("/images/modular/caminho-pedrinhas-v01.webp")} x="1117" y="1185" width="90" height="60" pointerEvents="none"/></MovableMapElement>
     <SeaCharacters/>
     <MovableMapElement id="robert-pattinson-007-nonplayable"><image aria-label="Robert Pattinson como agente 007, com a pele brilhando ao sol, smoking e uma taça de martini" href={assetUrl("/images/modular/robert-pattinson-007-brilho-v05.gif")} x="933" y="500" width="28" height="42" pointerEvents="none"/></MovableMapElement>
+    <MovableMapElement id="presente-natal-troncho-sp-nonplayable"><image aria-label="Presente de Natal de tela metálica, com olhos desalinhados, braços tortos e pés enormes" href={assetUrl("/images/modular/presente-natal-troncho-sp-v02.webp")} x="1430" y="820" width="60" height="40" pointerEvents="none"/></MovableMapElement>
     <Titanic/>
     <g transform="translate(1095.588457269 1459)" pointerEvents="none" aria-label="Buraco que Paula está cavando"><ellipse cx="-7" cy="0" rx="11" ry="5" fill="#AB7F48" stroke="#CDA260" strokeWidth="2"/><path d="M-15 0Q-7-5 2 0" fill="none" stroke="#735733" strokeWidth="2"/><path d="M-22 3Q-18-5-13 1L-10 5Z" fill="#D8B87B" stroke="#BE965B" strokeWidth="1"/></g>
     {savannaProps.filter(item=>item.kind==='savannaOasis').map(item=><SavannaProp key={item.id} item={item}/>)}

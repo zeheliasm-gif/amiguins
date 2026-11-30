@@ -113,8 +113,8 @@
   },
   "gabriela-stephano": {
     "x": 72.71,
-    "y": 15.92,
-    "scale": 1,
+    "y": 15.85,
+    "scale": 0.95,
     "rotation": 0,
     "layer": 1,
     "hidden": false
@@ -4372,11 +4372,11 @@
     "hidden": false
   },
   "oficina-vendinhas-tree": {
-    "x": 943.4,
+    "x": 943.55,
     "y": 6.85,
     "scale": 1.4,
     "rotation": 0,
-    "layer": 0,
+    "layer": -1,
     "hidden": false
   },
   "oficina-vendinhas/fairProduce/-115/145": {
@@ -5216,8 +5216,8 @@
     "hidden": false
   },
   "hens-foraging-group::copy:2a12abaa-d2fc-41d6-96eb-ae9a16a1b9df": {
-    "x": 434.05,
-    "y": -215.83,
+    "x": 425.43,
+    "y": -219.31,
     "scale": 0.55,
     "rotation": 0,
     "layer": 0,
@@ -5844,9 +5844,9 @@
     "hidden": false
   },
   "leticia-figueiredo": {
-    "x": -60.6,
-    "y": -29.87,
-    "scale": 1.25,
+    "x": -60.53,
+    "y": -29.94,
+    "scale": 1.2,
     "rotation": 0,
     "layer": 2,
     "hidden": false
@@ -6449,6 +6449,19 @@
     "x": -18.54,
     "y": -59.3,
     "scale": 1.1,
-    "layer": 0
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "presente-natal-troncho-sp-nonplayable": {
+    "x": -73.88,
+    "y": 34.85,
+    "scale": 1.4,
+    "layer": 2
+  },
+  "vitoria-bruscato": {
+    "x": 11.28,
+    "y": -176.53,
+    "scale": 0.95
   }
 }
