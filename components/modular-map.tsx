@@ -119,9 +119,9 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
     <MovableMapElement id="silent-observer-newspaper"><image href={assetUrl("/images/modular/observador-jornal-v01.webp")} x="1140" y="1180" width="30" height="45" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="silent-observer-mug"><image href={assetUrl("/images/modular/observador-caneca-v01.webp")} x="1180" y="1180" width="30" height="45" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="silent-observer-tree"><image href={assetUrl("/images/modular/observador-arvore-v01.webp")} x="1220" y="1165" width="40" height="60" pointerEvents="none"/></MovableMapElement>
-    <MovableMapElement id="pingulin-microphone-original"><image href={assetUrl("/images/modular/pingulin-microfone-original.webp")} x="2025" y="972" width="32" height="34.37" pointerEvents="none"/></MovableMapElement>
-    <MovableMapElement id="pingulin-headphones-original"><image href={assetUrl("/images/modular/pingulin-fone-original.webp")} x="2090" y="976" width="30" height="36.55" pointerEvents="none"/></MovableMapElement>
-    <MovableMapElement id="retired-mascot-grandpa-crochet"><image href={assetUrl("/images/modular/mascote-vovo-croche-v01.webp")} x="1240" y="815" width="30" height="45" pointerEvents="none"/></MovableMapElement>
+    <MovableMapElement id="pingulin-microphone-original"><image href={assetUrl("/images/modular/pingulin-microfone-natal-v01.webp")} x="2025" y="972" width="32" height="34.37" pointerEvents="none"/></MovableMapElement>
+    <MovableMapElement id="pingulin-headphones-original"><image href={assetUrl("/images/modular/pingulin-fone-natal-v01.webp")} x="2090" y="976" width="30" height="36.55" pointerEvents="none"/></MovableMapElement>
+    <MovableMapElement id="retired-mascot-grandpa-crochet"><image href={assetUrl("/images/modular/mascote-vovo-croche-noel-v01.webp")} x="1240" y="815" width="30" height="45" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="jorge-family-nonplayable"><g transform="translate(691.508051 1405) scale(0.75)" aria-label="Jorge, filho de Andressa e Jackson" pointerEvents="none"><svg x={-14.501953125/2} y={-44} width={14.501953125} height={45} viewBox="640 0 330 1024" overflow="hidden"><image href={assetUrl("/images/characters/andressa-jackson-jorge-v01.webp")} width="1536" height="1024"/></svg></g></MovableMapElement>
     <MovableMapElement id="marlon-virus-nonplayable"><image href={assetUrl("/images/modular/marlon-virus-v01.webp")} x="1500" y="1050" width="22" height="22" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="hen-rebeca-accessories"><image href={assetUrl("/images/modular/galinha-rebeca-v01.webp")} x="1490" y="1090" width="25" height="30" pointerEvents="none"/></MovableMapElement>
@@ -131,14 +131,13 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
     <MovableMapElement id="football-field-bleachers"><g transform="translate(944 1098)" pointerEvents="none"><g transform={uprightProjection(-.554, .587).transform}><image href={assetUrl("/images/modular/campinho-arquibancada-v02.webp")} width="380" height="253.33"/></g></g></MovableMapElement>
     <MovableMapElement id="lola-julio"><image aria-label="Lola, cachorrinha mini com chapéu rosa, e Julio, cachorro preto de grande porte, perto da Flavia" href={assetUrl("/images/modular/lola-julio-v01.webp")} x="1290" y="1307.67" width="44" height="29.33" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="nai-galinha-nonplayable"><image aria-label="Nai fantasiada de galinha em frente ao cafézIN" href={assetUrl("/images/modular/nai-galinha-npc-v02.webp")} x="1925" y="825" width="30" height="45" pointerEvents="none"/></MovableMapElement>
-    <MovableMapElement id="lula-nonplayable"><image href={assetUrl("/images/modular/lula-npc-v02.webp")} x="1550" y="755" width="28" height="42" pointerEvents="none"/></MovableMapElement>
+    <MovableMapElement id="lula-nonplayable"><image href={assetUrl("/images/modular/lula-npc-noel-v01.webp")} x="1550" y="755" width="28" height="42" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="estatua-inusitada-nonplayable"><image aria-label="Estátua inusitada com plaquinha amarela" href={assetUrl("/images/modular/estatua-inusitada-v01.webp")} x="1115" y="690" width="36" height="38.38" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="vini-jr-nonplayable"><image aria-label="Vini Jr ao lado de Vinícius Macedo" href={assetUrl("/images/modular/vini-jr-npc-v01.webp")} x="1003" y="632" width="30" height="45" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="toxic-landfill"><image aria-label="Aterro de lixo tóxico com tambores e resíduos" href={assetUrl("/images/modular/aterro-toxico-residuos-v01.webp")} x="2220" y="1350" width="140" height="93.33" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="toxic-landfill-sign"><image aria-label="Placa de madeira envelhecida com selo Toxic Places To Work — Empresa Certificada" href={assetUrl("/images/modular/aterro-placa-madeira-v01.webp")} x="2327" y="1381" width="42" height="38.38" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="mariah-carey-frozen-nonplayable">
-      <image aria-label="Mariah Carey com o gelo derretido até a barra do vestido" href={assetUrl("/images/modular/mariah-carey-descongelando-v04-estatica.webp")} x="1355" y="865" width="34" height="51" pointerEvents="none"/>
-      <path className="mariah-thaw-drop" d="M1362.5 893.5c-.15.4-.36.64-.36.89a.36.36 0 0 0 .72 0c0-.25-.21-.49-.36-.89Z" fill="#39cfff" stroke="#116589" strokeWidth=".08" pointerEvents="none" aria-hidden="true"/>
+      <image aria-label="Mariah Carey totalmente descongelada" href={assetUrl("/images/modular/mariah-carey-descongelada-v01.webp")} x="1355" y="865" width="34" height="51" pointerEvents="none"/>
     </MovableMapElement>
     <MovableMapElement id="erika-hilton-nonplayable"><image aria-label="Érika Hilton falando em um megafone na pracinha" href={assetUrl("/images/modular/erika-hilton-npc-v01.webp")} x="1390" y="824" width="32" height="48" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="ronaldinho-gaucho-nonplayable"><image aria-label="Ronaldinho Gaúcho no campo de futebol" href={assetUrl("/images/modular/ronaldinho-gaucho-npc-v01.webp")} x="1110" y="1207" width="26" height="39" pointerEvents="none"/></MovableMapElement>
@@ -152,6 +151,7 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
     <MovableMapElement id="spoiled-spilled-milk"><image href={assetUrl("/images/modular/leite-derramado-estragado-v01.webp")} x="745" y="1345" width="40" height="31" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="cottage-stone-path"><image href={assetUrl("/images/modular/caminho-pedrinhas-v01.webp")} x="1117" y="1185" width="90" height="60" pointerEvents="none"/></MovableMapElement>
     <SeaCharacters/>
+    <MovableMapElement id="robert-pattinson-007-nonplayable"><image aria-label="Robert Pattinson como agente 007, com a pele brilhando ao sol, smoking e uma taça de martini" href={assetUrl("/images/modular/robert-pattinson-007-brilho-v05.gif")} x="933" y="500" width="28" height="42" pointerEvents="none"/></MovableMapElement>
     <Titanic/>
     <g transform="translate(1095.588457269 1459)" pointerEvents="none" aria-label="Buraco que Paula está cavando"><ellipse cx="-7" cy="0" rx="11" ry="5" fill="#AB7F48" stroke="#CDA260" strokeWidth="2"/><path d="M-15 0Q-7-5 2 0" fill="none" stroke="#735733" strokeWidth="2"/><path d="M-22 3Q-18-5-13 1L-10 5Z" fill="#D8B87B" stroke="#BE965B" strokeWidth="1"/></g>
     {savannaProps.filter(item=>item.kind==='savannaOasis').map(item=><SavannaProp key={item.id} item={item}/>)}
@@ -249,7 +249,8 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
     <MovableMapElement id="editable-residential-building"><image href={assetUrl("/images/modular/metropole-residencial-v01.webp")} x="780" y="860" width="95" height="120" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="central-circular-square" locked>
       {/* Seasonal artwork. The regular plaza is praca-central-circular-v01.webp. */}
-      <image aria-label="Pracinha com trabalhadores montando árvores de Natal" href={assetUrl("/images/modular/praca-central-natal-montagem-v01.webp")} x="760" y="720" width="300" height="224.8" pointerEvents="none"/>
+      <image data-place-id="pracinha" aria-label="Pracinha decorada para o Natal" href={assetUrl("/images/modular/praca-central-natal-v01.webp")} x="760" y="720" width="300" height="224.8" pointerEvents="none"/>
+      <image className="christmas-lights" aria-hidden="true" href={assetUrl("/images/modular/praca-central-natal-pisca-v01.gif")} x="760" y="720" width="300" height="224.8" pointerEvents="none"/>
     </MovableMapElement>
     <MovableMapElement id="linkedin-building-reimport-v02"><image href={assetUrl("/images/modular/linkedin-predio-v02.webp")} x="1100" y="750" width="175" height="137.4" pointerEvents="none"/></MovableMapElement>
     <MovableMapElement id="desert-camel"><image href={assetUrl("/images/modular/deserto-camelo-v01.webp")} x="1550" y="35" width="78" height="65" pointerEvents="none"/></MovableMapElement>

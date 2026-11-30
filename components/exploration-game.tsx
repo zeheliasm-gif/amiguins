@@ -22,9 +22,18 @@ const categories=[{id:'people',label:'AMIGUINS'},{id:'places',label:'Espacins'}]
 const cafeLocation=eastFillers.find(item=>item.id==='east-cafe')!;
 const targets:Target[]=[...mapCharacters, ...modularDestinations.map<Target>(d=>({id:d.id,name:d.name,article:'o',category:'places',x:d.x,y:d.y,width:0,height:0,clue:'Procure '+d.name+' no mapa.'})),{id:'east-cafe',name:'cafézIN',article:'o',category:'places',x:cafeLocation.x,y:cafeLocation.y,width:0,height:0,clue:'Procure o cafézIN no mapa.'}];
 
-const destinationPortraits:Record<string,string>={"pingos-nos-ins":"pingos-nos-ins-redacao-v04.webp","east-cafe":cafeArtwork,"colabin":"colabin-laboratorio-v02.webp","vagao-feminino":"metro-vagao-feminino-v04.webp","livrinhoteca":"livrinhoteca-isometrico-v01.webp","cineminha":"cineminha-isometrico-v01.webp","mercado-vagas":"mercado-vagas-isometrico-v01.webp","prefeintura":"prefeitura-render-v02.webp","taverna-joguins":"taverna-medieval-games-v04.webp","pracinha":"praca-central-circular-v01.webp","espacin-coloridin":"coloridin-arco-iris-frontal-v02.webp","linkedin":"linkedin-predio-v02.webp","jardim-secreto":"rosa-arvore-isometrica-v01.webp","estudio-criativins":"estudio-render-v02.webp","silicin-valley":"silicin-campus-v02.webp","departamento-xerifins":"xerifins-departamento-v01.webp","inglish-pub":"inglish-pub-render-v02.webp","oficina-vendinhas":"feira-roupas-v01.webp","torre-mistica":"torre-feiticaria-v02.webp","plaza-hispanica":"plaza-arcada-bandeiras-v02.webp","academia-marombins":"academia-render-v02.webp","binstro":"binstro-render-v02.webp","paises-africanos":"aeroporto-internacional-v02.webp"};
+const destinationPortraits:Record<string,string>={"pingos-nos-ins":"pingos-nos-ins-redacao-v04.webp","east-cafe":cafeArtwork,"colabin":"colabin-laboratorio-v02.webp","vagao-feminino":"metro-vagao-feminino-v04.webp","livrinhoteca":"livrinhoteca-isometrico-v01.webp","cineminha":"cineminha-isometrico-v01.webp","mercado-vagas":"mercado-vagas-isometrico-v01.webp","prefeintura":"prefeitura-natal-v01.webp","taverna-joguins":"taverna-medieval-games-v04.webp","pracinha":"praca-central-circular-v01.webp","espacin-coloridin":"coloridin-arco-iris-frontal-v02.webp","linkedin":"linkedin-predio-v02.webp","jardim-secreto":"rosa-arvore-isometrica-v01.webp","estudio-criativins":"estudio-render-v02.webp","silicin-valley":"silicin-campus-v02.webp","departamento-xerifins":"xerifins-departamento-v01.webp","inglish-pub":"inglish-pub-render-v02.webp","oficina-vendinhas":"feira-roupas-v01.webp","torre-mistica":"torre-feiticaria-v02.webp","plaza-hispanica":"plaza-arcada-bandeiras-v02.webp","academia-marombins":"academia-render-v02.webp","binstro":"binstro-render-v02.webp","paises-africanos":"aeroporto-internacional-v02.webp"};
 // Crop the existing illustration to the head without exposing the map pose or props.
 const facePortraits:Record<string,{width:number;height:number;crop:[number,number,number]}>= {
+  'marcos-santos':{width:1024,height:1536,crop:[315,0,410]},
+  'nicole-mayumi':{width:1024,height:1536,crop:[280,0,450]},
+  'stephanie-santos':{width:1024,height:1536,crop:[260,0,490]},
+  'isaque-meira':{width:1024,height:1536,crop:[240,0,480]},
+  'isa-andrade':{width:1024,height:1536,crop:[200,0,470]},
+  'joao-ribeiro':{width:1024,height:1536,crop:[320,0,420]},
+  'valdinei-junior':{width:1024,height:1536,crop:[260,0,470]},
+  'emelly-alves':{width:1024,height:1536,crop:[270,0,490]},
+  'luciana-gouveia':{width:1024,height:1536,crop:[300,0,470]},
   'sophia-spadao':{width:1024,height:1536,crop:[301,0,400]},
   'alana-becherer':{width:1024,height:1536,crop:[40,0,590]},
   'camilla-toscano':{width:1024,height:1536,crop:[310,5,520]},
@@ -83,7 +92,7 @@ const facePortraits:Record<string,{width:number;height:number;crop:[number,numbe
   'pamela-souza':{width:1024,height:1536,crop:[115,20,565]},
   'andressa-araujo':{width:1536,height:1024,crop:[185,0,415]},
   'jackson-alves-mota':{width:1536,height:1024,crop:[995,0,335]},
-  'ze-elias-dolfo':{width:1024,height:1536,crop:[210,50,405]},
+  'ze-elias-dolfo':{width:1024,height:1536,crop:[100,26,530]},
   'clara-marques':{width:1024,height:1536,crop:[240,10,550]},
   'bruna-lucas':{width:1024,height:1536,crop:[56,34,450]},
   'gabriela-ribeiro':{width:1024,height:1536,crop:[510,34,450]},
@@ -94,7 +103,7 @@ const facePortraits:Record<string,{width:number;height:number;crop:[number,numbe
   'laila-lafloufa':{width:1199,height:1312,crop:[294,8,595]},
   'tiago-vieira':{width:1083,height:1453,crop:[240,6,515]},
   'eric-barros':{width:1024,height:1536,crop:[300,0,430]},
-  'melissa-augustin':{width:1024,height:1536,crop:[170,15,470]},
+  'melissa-augustin':{width:1024,height:1536,crop:[105,0,550]},
   'ingrid-lima':{width:1166,height:1349,crop:[120,140,540]},
   'rebeca-araujo':{width:1024,height:1536,crop:[250,15,590]},
   'adriane-costa':{width:1024,height:1536,crop:[235,60,500]},
@@ -156,6 +165,10 @@ export default function ExplorationGame({optimized=false,hd=false,hdManifest}:{o
       const offset=layoutOffsets[id];
       if(offset&&(offset.layer??0)<gardenLayer+2)updates[id]={...offset,layer:gardenLayer+2};
     }
+    const stephanie=layoutOffsets['stephanie-santos']??{x:0,y:0};
+    if((stephanie.layer??0)<4)updates['stephanie-santos']={...stephanie,layer:4};
+    const emelly=layoutOffsets['emelly-alves']??{x:0,y:0};
+    if((emelly.layer??0)<20)updates['emelly-alves']={...emelly,layer:20};
     const melissa=layoutOffsets['melissa-augustin']??{x:0,y:0};
     if((melissa.layer??0)<gardenLayer+2)updates['melissa-augustin']={...melissa,layer:gardenLayer+2};
     const rodolfo=layoutOffsets['rodolfo-monegatto']??{x:0,y:0};
@@ -244,7 +257,7 @@ export default function ExplorationGame({optimized=false,hd=false,hdManifest}:{o
     const placeCamera=()=>{
       if(initialCameraPlaced.current)return;
       const file=destinationPortraits.pracinha;
-      const image=Array.from(v.querySelectorAll<SVGImageElement>(`image[href="${assetUrl(`/images/modular/${file}`)}"], [data-place-file="${file}"]`)).find(node=>node.getBoundingClientRect().width>0);
+      const image=Array.from(v.querySelectorAll<SVGElement>(`[data-place-id="pracinha"], [data-place-file="${file}"]`)).find(node=>node.getBoundingClientRect().width>0);
       if(!image)return;
       const rect=image.getBoundingClientRect(),frame=v.getBoundingClientRect();
       const next=boundedScroll(v.scrollLeft+rect.left-frame.left+rect.width/2-v.clientWidth/2,v.scrollTop+rect.top-frame.top+rect.height/2-v.clientHeight/2,v.clientWidth,v.clientHeight,v.scrollWidth,v.scrollHeight);
@@ -349,7 +362,7 @@ export default function ExplorationGame({optimized=false,hd=false,hdManifest}:{o
     // Follow rendered artwork rather than the original lot coordinates. The
     // browser bounds include editor translations, rotation, scale and portals.
     const file=id==='jardim-secreto'?'jardim-labirinto-unificado-v01.webp':destinationPortraits[id];
-    const images=Array.from(v.querySelectorAll<SVGImageElement>(`image[href="${assetUrl(`/images/modular/${file}`)}"], [data-place-file="${file}"]`));
+    const images=Array.from(v.querySelectorAll<SVGElement>(`[data-place-id="${id}"], image[href="${assetUrl(`/images/modular/${file}`)}"], [data-place-file="${file}"]`));
     const image=images.find(node=>{
       const rect=node.getBoundingClientRect();
       return rect.width>0&&rect.height>0;

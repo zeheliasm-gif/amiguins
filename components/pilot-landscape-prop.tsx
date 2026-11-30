@@ -1,3 +1,7 @@
+'use client';
+
+import {useContext,useEffect,useRef,useState} from 'react';
+import {MapEditorContext} from './map-layout-editor';
 import {assetUrl} from '@/lib/asset-url';
 import { projectGround } from '@/lib/map-projection';
 import { mapPalette as p } from '@/lib/modular-map';
@@ -17,18 +21,43 @@ const illustratedProps = {
 };
 
 export default function PilotLandscapeProp({ item }: { item: LandscapeProp }) {
+  const editor=useContext(MapEditorContext);
+  const [desktop,setDesktop]=useState(false);
+  const linkPress=useRef<{x:number;y:number}|null>(null);
+  useEffect(()=>{
+    if(item.id!=='civic-city-notice')return;
+    const media=window.matchMedia('(min-width: 701px) and (hover: hover) and (pointer: fine)');
+    const update=()=>setDesktop(media.matches);
+    update();
+    media.addEventListener('change',update);
+    return()=>media.removeEventListener('change',update);
+  },[item.id]);
   const at = projectGround(item.x,item.y);
   const treeWidth = item.size ?? 105;
   const illustration = item.kind === 'clock' || item.kind === 'lamp' || item.kind === 'popcorn' || item.kind === 'planter' || item.kind === 'table' || item.kind === 'notice' || item.kind === 'bollard' ? illustratedProps[item.kind] : null;
-  if (illustration) return <g data-landscape={item.id} transform={`translate(${at.x} ${at.y})`} pointerEvents="none" aria-hidden="true">
+  if (illustration) return <g data-landscape={item.id} transform={`translate(${at.x} ${at.y})`} pointerEvents="none" aria-hidden={item.id==='civic-city-notice'?undefined:true}>
     <image href={assetUrl(`${pilotAssetPath}${item.id==='civic-city-notice'?'mural-workshop-capcut-v01.webp':illustration.file}`)} x={-illustration.anchorX*illustration.scale} y={-illustration.anchorY*illustration.scale} width={illustration.width*illustration.scale} height={illustration.height*illustration.scale} preserveAspectRatio="xMidYMid meet"/>
     {item.id==='civic-city-notice'&&<g transform="scale(.052) translate(-700 -965)">
       <g transform="matrix(1 .342 0 1 430 330)">
-        <text x="265" y="44" textAnchor="middle" fill="#1C1C1C" fontFamily="var(--font-gasoek), sans-serif" fontSize="43">
-          {['Já seguiu','a gente no','insta?','@amiguins_'].map((line,i)=><tspan key={line} x="265" dy={i===0?0:49}>{line}</tspan>)}
+        <text x="265" y="44" textAnchor="middle" fill="#1C1C1C" fontFamily="var(--font-gasoek), sans-serif" fontSize="36">
+          {['Preencha seu','perfil no','novíssimo','ÍNDICE DOS','AMIGUINS'].map((line,i)=><tspan key={line} x="265" dy={i===0?0:42}>{line}</tspan>)}
         </text>
       </g>
     </g>}
+    {item.id==='civic-city-notice'&&desktop&&!editor.enabled&&<a
+      href="https://indice.amiguins.com" target="_blank" rel="noopener noreferrer"
+      aria-label="Preencha seu perfil no Índice dos Amiguins (abre em nova aba)"
+      style={{cursor:'pointer',pointerEvents:'all'}}
+      onPointerDown={event=>{linkPress.current={x:event.clientX,y:event.clientY};}}
+      onClick={event=>{
+        const start=linkPress.current;
+        if(start&&Math.abs(event.clientX-start.x)+Math.abs(event.clientY-start.y)>5)event.preventDefault();
+        linkPress.current=null;
+        event.stopPropagation();
+      }}>
+      <rect x={-illustration.anchorX*illustration.scale} y={-illustration.anchorY*illustration.scale}
+        width={illustration.width*illustration.scale} height={illustration.height*illustration.scale} fill="transparent"/>
+    </a>}
   </g>;
   return <g data-landscape={item.id} transform={`translate(${at.x} ${at.y})`} pointerEvents="none" aria-hidden="true" stroke={p.ink} strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round">
     <ellipse cx="7" cy="3" rx={item.kind==='tree'?22:19} ry="8" fill={p.ink} opacity=".12" stroke="none"/>

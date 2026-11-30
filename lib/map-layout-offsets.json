@@ -309,7 +309,7 @@
     "y": 18.92,
     "scale": 1,
     "rotation": 0,
-    "layer": 1,
+    "layer": 2,
     "hidden": false
   },
   "filler-west-table": {
@@ -1735,11 +1735,11 @@
     "hidden": false
   },
   "civic-tower-tree": {
-    "x": 216.2,
-    "y": 48.49,
+    "x": 216.15,
+    "y": 48.41,
     "scale": 1.2,
     "rotation": 0,
-    "layer": 0,
+    "layer": 1,
     "hidden": false
   },
   "ground-grass-organic": {
@@ -2828,8 +2828,8 @@
   },
   "gabriel-martins": {
     "x": -107.12,
-    "y": 3.2,
-    "scale": 1.2,
+    "y": 3.11,
+    "scale": 1.25,
     "rotation": 0,
     "layer": 1,
     "hidden": false
@@ -3039,7 +3039,7 @@
     "y": 48.29,
     "scale": 0.8,
     "rotation": 0,
-    "layer": 2,
+    "layer": 3,
     "hidden": false
   },
   "linkedin/linkedinCheckin/120/148": {
@@ -3108,7 +3108,7 @@
   },
   "civic-plaza-tree": {
     "x": 191.31,
-    "y": 173.53,
+    "y": 173.27,
     "scale": 1.55,
     "rotation": 0,
     "layer": 0,
@@ -4332,8 +4332,8 @@
     "hidden": false
   },
   "oficina-vendinhas/fairClothes/-105/-115": {
-    "x": 653.61,
-    "y": -321.74,
+    "x": 653.49,
+    "y": -321.88,
     "scale": 1,
     "rotation": 0,
     "layer": 1,
@@ -4348,19 +4348,19 @@
     "hidden": false
   },
   "oficina-vendinhas/fairCeramics/-105/30": {
-    "x": 670.11,
-    "y": -330.24,
+    "x": 669.99,
+    "y": -330.38,
     "scale": 1,
     "rotation": 0,
-    "layer": 1,
+    "layer": 2,
     "hidden": false
   },
   "oficina-vendinhas/fairElectronics/95/35": {
-    "x": 623.12,
+    "x": 623.28,
     "y": -359.9,
     "scale": 1,
     "rotation": 0,
-    "layer": 1,
+    "layer": 3,
     "hidden": false
   },
   "oficina-vendinhas-lamp": {
@@ -4372,7 +4372,7 @@
     "hidden": false
   },
   "oficina-vendinhas-tree": {
-    "x": 943.31,
+    "x": 943.4,
     "y": 6.85,
     "scale": 1.4,
     "rotation": 0,
@@ -5439,7 +5439,7 @@
     "hidden": false
   },
   "pingulin-microphone-original": {
-    "x": 13.48,
+    "x": 13.57,
     "y": 2.9,
     "scale": 1.1,
     "rotation": 0,
@@ -5998,7 +5998,7 @@
   "andre-luiz-fernandes": {
     "x": -41.8,
     "y": -153.52,
-    "scale": 1.35,
+    "scale": 1.25,
     "rotation": 0,
     "layer": 0,
     "hidden": false
@@ -6108,9 +6108,9 @@
     "hidden": false
   },
   "mariah-carey-frozen-nonplayable": {
-    "x": -86.63,
-    "y": -120.04,
-    "scale": 1.05,
+    "x": -88.15,
+    "y": -116.26,
+    "scale": 1.3,
     "rotation": 0,
     "layer": 2,
     "hidden": false
@@ -6338,13 +6338,13 @@
     "y": -4.43,
     "scale": 1,
     "rotation": 0,
-    "layer": 5,
+    "layer": 21,
     "hidden": false
   },
   "laila-lafloufa": {
-    "x": 104.65,
-    "y": -77.76,
-    "scale": 0.6,
+    "x": 103.94,
+    "y": -73.28,
+    "scale": 0.55,
     "rotation": 0,
     "layer": 0,
     "hidden": false
@@ -6356,5 +6356,99 @@
     "rotation": 0,
     "layer": 0,
     "hidden": false
+  },
+  "emelly-alves": {
+    "x": -75.83,
+    "y": 28.32,
+    "scale": 1.25,
+    "rotation": 0,
+    "layer": 20,
+    "hidden": false
+  },
+  "stephanie-santos": {
+    "x": 52.85,
+    "y": 11.48,
+    "scale": 1.25,
+    "rotation": 0,
+    "layer": 4,
+    "hidden": false
+  },
+  "titanic-jack-rose": {
+    "x": 4.23,
+    "y": 2.71,
+    "scale": 1,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "titanic-roberto-carlos": {
+    "x": 5.91,
+    "y": 1.53,
+    "scale": 1.15,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "luciana-gouveia": {
+    "x": -62.65,
+    "y": -33.52,
+    "scale": 1.1,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "valdinei-junior": {
+    "x": -201.29,
+    "y": -77.71,
+    "scale": 1.2,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "joao-ribeiro": {
+    "x": 51.56,
+    "y": -67.71,
+    "scale": 1.35,
+    "rotation": 0,
+    "layer": 2,
+    "hidden": false
+  },
+  "isa-andrade": {
+    "x": -6.87,
+    "y": -3.55,
+    "scale": 1.1,
+    "rotation": 0,
+    "layer": 1,
+    "hidden": false
+  },
+  "isaque-meira": {
+    "x": 11.96,
+    "y": 0.15,
+    "scale": 1,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "nicole-mayumi": {
+    "x": 38.65,
+    "y": -315.29,
+    "scale": 1.25,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
+  },
+  "marcos-santos": {
+    "x": 231.94,
+    "y": 202.12,
+    "scale": 1.2,
+    "rotation": 0,
+    "layer": 3,
+    "hidden": false
+  },
+  "robert-pattinson-007-nonplayable": {
+    "x": -18.54,
+    "y": -59.3,
+    "scale": 1.1,
+    "layer": 0
   }
 }

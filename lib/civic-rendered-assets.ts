@@ -81,7 +81,7 @@ export const civicRenderedAssets:Record<string,CivicArt>={
   quiosque:{file:'pracinha-quiosque-v01.webp',width:1415,height:1111,anchorX:770,anchorY:1030,scale:.065,risingSlope:-.50,fallingSlope:.44},
   fonte:{file:'pracinha-fonte-v01.webp',width:1448,height:1086,anchorX:724,anchorY:760,scale:.08},
   torre:{file:'torre-feiticaria-v02.webp',width:1024,height:1536,anchorX:550,anchorY:1470,scale:.18,risingSlope:-.58,fallingSlope:.43},
-  prefeitura:{file:'prefeitura-render-v02.webp',width:1415,height:1111,anchorX:850,anchorY:1010,scale:.16,mirror:true,risingSlope:-.58,fallingSlope:.34},
+  prefeitura:{file:'prefeitura-natal-v01.webp',width:1415,height:1111,anchorX:850,anchorY:1010,scale:.16,mirror:true,risingSlope:-.58,fallingSlope:.34},
 };
 
 

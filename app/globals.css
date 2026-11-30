@@ -392,14 +392,15 @@ h1,h2,h3,h4,h5,h6,button,label,.eyebrow,.progress-label,.category-count,.map-top
 .game-milestone > span { width:100%; text-align:center; }
 .game-milestone button { position:absolute; top:8px; right:8px; margin:0; pointer-events:auto; }
 
-/* Animate only the water drop and respect reduced-motion preferences. */
-.mariah-thaw-drop { opacity: 0; }
-@media (prefers-reduced-motion: no-preference) {
-  .mariah-thaw-drop { animation: mariah-drip 1.45s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .christmas-lights { display: none; }
 }
-@keyframes mariah-drip {
-  0% { transform: translateY(0); opacity: 0; }
-  5% { opacity: 1; }
-  88% { opacity: 1; }
-  100% { transform: translateY(14px); opacity: 0; }
+
+.prefeitura-light {
+  animation: prefeitura-twinkle 1.8s ease-in-out infinite;
+}
+
+@keyframes prefeitura-twinkle {
+  0%, 75%, 100% { opacity: 0; }
+  30% { opacity: .85; }
 }
