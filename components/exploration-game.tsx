@@ -25,6 +25,7 @@ const targets:Target[]=[...mapCharacters, ...modularDestinations.map<Target>(d=>
 const destinationPortraits:Record<string,string>={"pingos-nos-ins":"pingos-nos-ins-redacao-v04.webp","east-cafe":cafeArtwork,"colabin":"colabin-laboratorio-v02.webp","vagao-feminino":"metro-vagao-feminino-v04.webp","livrinhoteca":"livrinhoteca-isometrico-v01.webp","cineminha":"cineminha-isometrico-v01.webp","mercado-vagas":"mercado-vagas-isometrico-v01.webp","prefeintura":"prefeitura-natal-v01.webp","taverna-joguins":"taverna-medieval-games-v04.webp","pracinha":"praca-central-circular-v01.webp","espacin-coloridin":"coloridin-arco-iris-frontal-v02.webp","linkedin":"linkedin-predio-v02.webp","jardim-secreto":"rosa-arvore-isometrica-v01.webp","estudio-criativins":"estudio-render-v02.webp","silicin-valley":"silicin-campus-v02.webp","departamento-xerifins":"xerifins-departamento-v01.webp","inglish-pub":"inglish-pub-render-v02.webp","oficina-vendinhas":"feira-roupas-v01.webp","torre-mistica":"torre-feiticaria-v02.webp","plaza-hispanica":"plaza-arcada-bandeiras-v02.webp","academia-marombins":"academia-render-v02.webp","binstro":"binstro-render-v02.webp","paises-africanos":"aeroporto-internacional-v02.webp"};
 // Crop the existing illustration to the head without exposing the map pose or props.
 const facePortraits:Record<string,{width:number;height:number;crop:[number,number,number]}>= {
+  'vitoria-bruscato':{width:1024,height:1536,crop:[170,85,630]},
   'marcos-santos':{width:1024,height:1536,crop:[315,0,410]},
   'nicole-mayumi':{width:1024,height:1536,crop:[280,0,450]},
   'stephanie-santos':{width:1024,height:1536,crop:[260,0,490]},
@@ -123,7 +124,7 @@ const facePortraits:Record<string,{width:number;height:number;crop:[number,numbe
 };
 function Portrait({target,optimized=false}:{target:Target;optimized?:boolean}){
   const mirrored=target.id==='naiane-de-mello'||target.id==='luara-nardelli'||target.id==='natalia-vannuchi';
-  if(optimized)return <img className="portrait" aria-hidden="true" alt="" src={assetUrl(`/images/menu-portraits/${target.id==='gabriel-martins'?'gabriel-martins-pb-v01':target.id}.webp`)} style={{objectFit:'contain',transform:mirrored?'scaleX(-1)':undefined}}/>;
+  if(optimized)return <img className="portrait" aria-hidden="true" alt="" src={assetUrl(`/images/menu-portraits/${target.id==='gabriel-martins'?'gabriel-martins-pb-v01':target.id==='vitoria-bruscato'?'vitoria-bruscato-v02':target.id}.webp`)} style={{objectFit:'contain',transform:mirrored?'scaleX(-1)':undefined}}/>;
   const person=mapCharacters.find(p=>p.id===target.id),face=facePortraits[target.id];
   if(person&&face){const [x,y,size]=face.crop;return <svg className="portrait face-portrait" style={{transform:mirrored?'scaleX(-1)':undefined}} aria-hidden="true" viewBox={`${x} ${y} ${size} ${size}`}><image href={assetUrl(person.file)} width={face.width} height={face.height}/></svg>;}
   return <img className="portrait" aria-hidden="true" alt="" src={assetUrl(`/images/modular/${destinationPortraits[target.id]}`)} style={{objectFit:'contain'}}/>;

@@ -1,6 +1,7 @@
 import type { Target } from './game-data';
 
 export const mapCharacters: (Target & { file: string; elevation?: number; isSheriff?: boolean; spriteFrame?: { x: number; y: number; width: number; height: number; sourceWidth: number; sourceHeight: number } })[] = [
+  { id: 'vitoria-bruscato', name: 'Vitória Bruscato', article: 'a', category: 'people', x: 1980, y: 1300, width: 36, height: 54, file: '/images/characters/vitoria-bruscato-v02.webp', clue: 'Vitória é professora de ritmos e zumba e está dançando em frente ao ginásio marombINs, de regata laranja e calça roxa.' },
   { id: 'marcos-santos', name: 'Marcos Santos', article: 'o', category: 'people', x: 1219, y: 1219, width: 32, height: 48, file: '/images/characters/marcos-santos-v01.webp', clue: 'Marcos é social media e está perto das barracas da feira, de camiseta branca e óculos, com um celular e um calendário de publicações.' },
   { id: 'nicole-mayumi', name: 'Nicole Mayumi', article: 'a', category: 'people', x: 2900, y: 1230, width: 32, height: 48, file: '/images/characters/nicole-mayumi-v01.webp', clue: 'Nicole está perto do silicIN valley, de blusa preta, jeans claro, franja e colar dourado.' },
   { id: 'stephanie-santos', name: 'Stéphanie Santos', article: 'a', category: 'people', x: 1678, y: -50, width: 36, height: 54, file: '/images/characters/stephanie-santos-v01.webp', clue: 'Stéphanie está junto à floresta, de óculos vinho, camiseta azul com uma abelha e calça amarela, acompanhada de três abelhinhas fofas.' },
