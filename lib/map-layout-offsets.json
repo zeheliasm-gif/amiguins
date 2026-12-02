@@ -6052,8 +6052,8 @@
     "hidden": false
   },
   "tais-alvarez": {
-    "x": -37.16,
-    "y": 52.27,
+    "x": -43.3,
+    "y": 51.71,
     "scale": 0.95,
     "rotation": 0,
     "layer": 1,
@@ -6457,11 +6457,16 @@
     "x": -73.88,
     "y": 34.85,
     "scale": 1.4,
-    "layer": 2
+    "rotation": 0,
+    "layer": 2,
+    "hidden": false
   },
   "vitoria-bruscato": {
     "x": 11.28,
     "y": -176.53,
-    "scale": 0.95
+    "scale": 0.95,
+    "rotation": 0,
+    "layer": 0,
+    "hidden": false
   }
 }

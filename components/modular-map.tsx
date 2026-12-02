@@ -165,7 +165,7 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
       if (destination.type === 'character') {
         if (destination.id === 'camila-ochoa') return null;
         const at = projectGround(destination.x, destination.y);
-        return <g key={destination.id} id={`character-${destination.id}`} data-character={destination.id} transform={`translate(${at.x} ${at.y-(destination.elevation??0)}) scale(${buildingScale})`} className="modular-destination map-character" role="button" tabIndex={0} aria-label={`Encontrar ${destination.name}`} onClick={() => onSelect(destination.id)} onKeyDown={event => { if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onSelect(destination.id, true); } }}>
+        return <><g key={destination.id} id={`character-${destination.id}`} data-character={destination.id} transform={`translate(${at.x} ${at.y-(destination.elevation??0)}) scale(${buildingScale})`} className="modular-destination map-character" role="button" tabIndex={0} aria-label={`Encontrar ${destination.name}`} onClick={() => onSelect(destination.id)} onKeyDown={event => { if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); onSelect(destination.id, true); } }}>
 
           <rect x={-destination.width/2} y={1-destination.height} width={destination.width} height={destination.height+1} rx={5} fill="transparent"/>
           {destination.spriteFrame ? <svg x={-destination.width/2} y={1-destination.height} width={destination.width} height={destination.height} viewBox={`${destination.spriteFrame.x} ${destination.spriteFrame.y} ${destination.spriteFrame.width} ${destination.spriteFrame.height}`} overflow="hidden" pointerEvents="none"><image href={assetUrl(destination.file)} width={destination.spriteFrame.sourceWidth} height={destination.spriteFrame.sourceHeight}/></svg> : <image transform={destination.id==='natalia-vannuchi'?'scale(-1 1)':undefined} href={assetUrl(destination.file)} x={-destination.width/2} y={1-destination.height} width={destination.width} height={destination.height} pointerEvents="none"/>}
@@ -175,7 +175,11 @@ export default function ModularMap({ selected, onSelect }: { selected: string | 
               <image href={assetUrl('/images/modular/silvio-santos-fantasma-v02.webp')} x="-14" y="-42" width="28" height="42" opacity=".78"/>
             </g>
           </g>}
-        </g>;
+        </g>
+        {destination.id==='tais-alvarez'&&<g transform={`translate(${at.x} ${at.y-(destination.elevation??0)}) scale(${buildingScale})`} pointerEvents="none" aria-label="Stuart Little desmaiado aos pés da Taís, não jogável">
+          <image href={assetUrl('/images/modular/stuart-little-desmaiado-v01.webp')} x="3" y="-4" width="22" height="11"/>
+        </g>}
+        </>;
       }
       if (destination.type === 'garden') return <GardenStudyProp key={destination.id} item={destination}/>;
       if (destination.type === 'east-filler') return <EastFiller key={destination.id} item={destination}/>;
