@@ -1,0 +1,3 @@
+Tool: built-in image_gen
+Style reference: public/images/modular/lula-npc-v02.png
+Prompt: Create an isolated transparent game sprite of Stuart Little, small white anthropomorphic mouse wearing red sweater and beige pants, fainted and unharmed, resting on his side with closed eyes, relaxed paws and visible pink tail and ears. Gentle non-graphic cartoon. Match the supplied illustration's style exactly: simple cartoon proportions, thick black contours, flat colors, block shadows, no realistic textures. Whole mouse visible in a horizontal composition, slight overhead isometric game view. No scenery, no lettering.
