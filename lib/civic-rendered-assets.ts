@@ -61,6 +61,7 @@ export const civicRenderedAssets:Record<string,CivicArt>={
   tavern:{file:'taverna-medieval-games-v04.webp',width:1415,height:1111,anchorX:720,anchorY:1060,scale:.155,risingSlope:-.58,fallingSlope:.58},
   tavernPicnic:{file:'parque-piquenique-v01.webp',width:1448,height:1086,anchorX:710,anchorY:940,scale:.044,risingSlope:-.577,fallingSlope:.577},
   tavernRoundTable:{file:'taverna-mesa-redonda-v01.webp',width:1415,height:1111,anchorX:710,anchorY:900,scale:.043},
+  tavernPodcast:{file:'fala-tavernin-podcast-v02.webp',width:1415,height:1111,anchorX:710,anchorY:900,scale:.043},
   tavernBench:{file:'parque-banco-v01.webp',width:1415,height:1111,anchorX:720,anchorY:940,scale:.042},
   eastCafe:{file:cafeArtwork,width:1536,height:1024,anchorX:800,anchorY:840,scale:.09,risingSlope:-.58,fallingSlope:.34},
   valleyPrototype:{file:'silicin-prototipos-v01.webp',width:1415,height:1111,anchorX:725,anchorY:925,scale:.07,mirror:true,risingSlope:-.32,fallingSlope:.56},

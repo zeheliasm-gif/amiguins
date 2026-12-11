@@ -20,5 +20,10 @@ export default function CivicRenderedProp({kind,x=0,y=0,locked=false}:{kind:stri
     {kind === 'prefeitura' && <svg x={-art.anchorX} y={-art.anchorY} width={art.width} height={art.height} viewBox="0 0 1417 1110" className="christmas-lights" aria-hidden="true" pointerEvents="none">
       {prefeituraLights.map(([cx, cy], index) => <circle key={`${cx}-${cy}`} className="prefeitura-light" cx={cx} cy={cy} r="12" fill="#fff6c8" style={{animationDelay: `-${(index % 3) * .6}s`}}/>)}
     </svg>}
+    {kind === 'tavernPodcast' && <g pointerEvents="none" aria-label="Fala TavernIN — mesa de podcast sem pessoas">
+      <circle cx={797-art.anchorX} cy={437-art.anchorY} r="10" fill="#ff2828">
+        <animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>}
   </g></g></g></MovableMapElement>;
 }

@@ -1,0 +1,3 @@
+Tool: built-in image_gen
+Edit target: public/images/modular/fala-tavernin-podcast-v01.webp
+Prompt: Change ONLY the drink inside BOTH ceramic mugs from dark brown coffee to golden amber beer with a thick creamy white frothy foam head and a few bubbles slightly above each rim. Keep ceramic mugs blue-white-gold, identical positions and size. Preserve table, three empty stools, microphones, mixer, headphones, Fala TavernIN text, recording light position, cartoon outlines, isometric angle, layout and transparency. Whole sprite, same canvas aspect ratio.
