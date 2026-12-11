@@ -8,7 +8,7 @@ import {projectGround} from '@/lib/map-projection';
 import {eastLots} from '@/lib/east-district-study';
 function TavernFurniture(){return <g data-tavern-furniture="rendered">
   <CivicRenderedProp kind="tavernRoundTable" x={-115} y={120}/>
-  <CivicRenderedProp kind="tavernRoundTable" x={-20} y={145}/>
+  <CivicRenderedProp kind="tavernPodcast" x={-20} y={145}/>
   <CivicRenderedProp kind="tavernRoundTable" x={85} y={120}/>
 </g>;}
 function TavernDucks(){const scope=useContext(MapElementScope);return <g pointerEvents="none" data-tavern-ducks="decorative">
