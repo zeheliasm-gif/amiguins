@@ -1,0 +1,4 @@
+Tool: built-in image_gen
+Style reference: public/images/modular/lula-npc-v02.png
+Identity reference: user-supplied Giovanna Montenegro portrait (not included in deployment).
+Prompt: Full-body transparent game sprite of Giovanna Montenegro. Match Lula's simple cartoon proportions, large head, oval expressive eyes looking at viewer, thick black contours, flat colors and controlled block shadows. Use Giovanna's facial identity: warm light-medium skin, dark eyes, dark hair in loose bun with face-framing locks, gentle smile, small hoops, gold pendant and simplified arm tattoos. Orange sleeveless top, navy trousers and simple shoes. Insurance company owner holding a navy folder labelled SEGUROS with shield/checkmark and house/car symbols, other hand on hip. Slight three-quarter body, full person visible, transparent background, no scenery or other people. Avoid realistic facial modelling, fine hair strands and photographic textures.
