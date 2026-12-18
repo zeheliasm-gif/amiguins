@@ -51,7 +51,6 @@ const facePortraits:Record<string,{width:number;height:number;crop:[number,numbe
   'vitoria-aragao':{width:1024,height:1536,crop:[295,25,410]},
   'carolina-cruz':{width:1024,height:1536,crop:[245,35,480]},
   'dani-souza':{width:1024,height:1536,crop:[235,30,440]},
-  'laine-cardoso':{width:1024,height:1536,crop:[285,20,410]},
   'ana-fragoso':{width:1024,height:1536,crop:[250,20,500]},
   'maju-martins':{width:1024,height:1536,crop:[230,20,410]},
   'bode':{width:1024,height:1536,crop:[215,0,565]},
